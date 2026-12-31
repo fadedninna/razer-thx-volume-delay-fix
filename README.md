@@ -47,7 +47,7 @@ By removing the `SFX` entries and switching `MFX` to `CVSOutAPOMFXOffload` in th
 
 ## How to Use
 
-1. Click the green **`<> Code`** button above → **`Download ZIP`**, then extract the folder (or `git clone https://github.com/fadedninna/razer-thx-volume-delay-fix.git`).
+1. Download **`razer-thx-volume-delay-fix-v1.0.0.zip`** from [Releases](https://github.com/fadedninna/razer-thx-volume-delay-fix/releases/latest) (or click **`<> Code` → `Download ZIP`**) and extract the folder.
 2. Double-click **`Apply-Fix.bat`** (or run `.\Fix-THXVolumeDelay.ps1 -Mode Apply` in PowerShell).
 3. Accept the Administrator (UAC) prompt. The script will:
    - Verify `CVSOutAPOMFXOffload` is officially registered on your machine (aborts safely if not).
